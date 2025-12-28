@@ -1,0 +1,25 @@
+{
+  "name": "js-4_hw-18",
+  "version": "1.0.0",
+  "description": "Homework 18",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/*.html --no-cache --public-url ./",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MashaKarri/JS-4_HW-18.git"
+  },
+  "author": "Mariya Dovgalyuk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MashaKarri/JS-4_HW-18/issues"
+  },
+  "homepage": "https://github.com/MashaKarri/JS-4_HW-18",
+  "dependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.3"
+  }
+}
